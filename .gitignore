@@ -1,0 +1,5 @@
+.sqlmesh/
+state/
+.cache/
+.env
+.DS_Store
